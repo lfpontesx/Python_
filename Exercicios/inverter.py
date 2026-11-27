@@ -11,7 +11,7 @@ def inverter_for(palavra):
 
 
 while True:
-    palavra = input("Digite uma palavra (ou 'sair' para encerrar): ")
+    palavra = input("Digite uma palavra (ou 'sair' para encerrar): ").strip()
     if not palavra:
         print("Entrada vazia. Por favor, digite uma palavra.")
         continue
